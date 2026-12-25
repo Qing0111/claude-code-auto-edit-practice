@@ -1,6 +1,6 @@
 # Claude Code 教學 EP06 練習素材
 
-這是 YouTube 影片〈Claude Code 教學｜丟原始影片進去，AI 自動剪片＋上字幕〉的練習素材。
+這是 YouTube 影片〈Claude Code 自動剪片：停頓、口誤自己剪，字幕和直式一次做完〉的練習素材。
 
 ## 下載
 
